@@ -1,0 +1,11 @@
+{
+  "name": "coxia-pdv",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "build:netlify": "node scripts/build-netlify.mjs",
+    "validate": "node scripts/validate-artifact.mjs",
+    "validate:netlify": "node scripts/validate-netlify.mjs"
+  }
+}

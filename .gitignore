@@ -1,0 +1,6 @@
+dist/
+site.tar.gz
+.sites-checkout/
+node_modules/
+.wrangler/
+.netlify/
